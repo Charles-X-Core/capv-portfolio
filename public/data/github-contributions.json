@@ -1,51 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T12:58:52.406Z",
+  "generatedAt": "2026-11-29T13:23:18.922Z",
   "period": {
-    "from": "2025-11-30",
-    "to": "2026-11-28"
+    "from": "2025-12-07",
+    "to": "2026-11-29"
   },
-  "totalContributions": 912,
+  "totalContributions": 916,
   "weeks": [
-    {
-      "days": [
-        {
-          "date": "2025-11-30",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-01",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-02",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-03",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-04",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-05",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-06",
-          "count": 0,
-          "level": 0
-        }
-      ]
-    },
     {
       "days": [
         {
@@ -2030,9 +1991,24 @@
         },
         {
           "date": "2026-11-28",
-          "count": 2,
+          "count": 4,
           "level": 1
         }
+      ]
+    },
+    {
+      "days": [
+        {
+          "date": "2026-11-29",
+          "count": 2,
+          "level": 1
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     }
   ]
